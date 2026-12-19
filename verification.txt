@@ -1,0 +1,10 @@
+Recomputed both Decimal grids. Both match the archive.
+513 x 257 grid, 131,841 samples, budgets 1 to 48
+First white budget compared with the direct Decimal escape update
+             Early      Same      Late     No escape by 48
+preview          2    65,534    66,048                257
+fast             2    65,534    66,048                257
+safe             0    65,536    66,048                257
+All 144 masks verified. The fast and preview masks are identical.
+At budget 48, all three modes match the reference at every sample.
+This checks recorded GPU output. No Metal kernel was run.

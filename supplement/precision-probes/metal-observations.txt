@@ -1,0 +1,57 @@
+Apple M4 Max Version 27.3 (Build 26C62)
+stride 272 orbit 32
+safe false
+c0 -1.0 step 7.450580596923828e-09 N 8 ref 8
+128 dC 0.0 fast 8.0 0.0 qs 8.0 0.0 counted 8.0 rebases 0.0 first 0.0 directQS 8.0 dd2 8.0 0.0 kernel ff000000 packaged ff000000
+256 dC 9.5367431640625e-07 fast -1.0 -9.536734e-07 qs 8.0 -9.536752e-07 counted 8.0 rebases 3.0 first 2.0 directQS 8.0 dd2 8.0 -9.536734e-07 kernel ff000000 packaged ff000000
+c0 -2.0 step 1e-20 N 23 ref 23
+0 dC -1e-20 fast 23.0 2.0 qs 23.0 2.0 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 23.0 2.0 kernel ff000000 packaged ff000000
+1 dC 0.0 fast 23.0 2.0 qs 23.0 2.0 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 23.0 2.0 kernel ff000000 packaged ff000000
+2 dC 1e-20 fast 23.0 1.9999999 qs 23.0 1.9999999 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 23.0 2.0 kernel ff000000 packaged ff000000
+c0 -2.0 step 1e-20 N 24 ref 24
+0 dC -1e-20 fast 23.0 2.0000005 qs 23.0 2.0000005 counted 23.0 rebases 0.0 first 0.0 directQS 24.0 dd2 24.0 2.0 kernel ffffffff packaged ffffffff
+1 dC 0.0 fast 24.0 2.0 qs 24.0 2.0 counted 24.0 rebases 0.0 first 0.0 directQS 24.0 dd2 24.0 2.0 kernel ff000000 packaged ff000000
+2 dC 1e-20 fast 24.0 1.9999995 qs 24.0 1.9999995 counted 24.0 rebases 0.0 first 0.0 directQS 24.0 dd2 24.0 2.0 kernel ff000000 packaged ff000000
+c0 -2.0 step 1e-20 N 128 ref 128
+0 dC -1e-20 fast 23.0 2.0000005 qs 23.0 2.0000005 counted 23.0 rebases 0.0 first 0.0 directQS 128.0 dd2 128.0 2.0 kernel ffffffff packaged ffffffff
+1 dC 0.0 fast 128.0 2.0 qs 128.0 2.0 counted 128.0 rebases 0.0 first 0.0 directQS 128.0 dd2 128.0 2.0 kernel ff000000 packaged ff000000
+2 dC 1e-20 fast -1.0 0.33455157 qs 128.0 0.18829262 counted 128.0 rebases 34.0 first 35.0 directQS 128.0 dd2 128.0 2.0 kernel ff000000 packaged ff000000
+c0 2.0000000074505806 step 7.450580596923828e-09 N 32 ref 1
+14 dC -1.1175870895385742e-08 fast 1.0 2.0 qs -1.0 2.0 counted -1.0 rebases 0.0 first 0.0 directQS 1.0 dd2 1.0 6.0 kernel ffffffff packaged ffffffff
+16 dC 3.725290298461914e-09 fast 1.0 2.0 qs -1.0 2.0 counted -1.0 rebases 0.0 first 0.0 directQS 1.0 dd2 1.0 6.0 kernel ffffffff packaged ffffffff
+c0 0.25001 step 1e-08 N 1061 ref 991
+0 dC -1.28e-06 fast -1.0 0.51351917 qs 1061.0 1.6370759 counted 1061.0 rebases 72.0 first 989.0 directQS 1060.0 dd2 1060.0 2.3404205 kernel ff000000 packaged ff000000
+c0 0.25001 step 1e-08 N 1062 ref 991
+0 dC -1.28e-06 fast -1.0 0.51351917 qs 1061.0 2.9300263 counted 1061.0 rebases 73.0 first 989.0 directQS 1060.0 dd2 1060.0 2.3404205 kernel ffffffff packaged ffffffff
+c0 0.25001 step 1e-08 N 2048 ref 991
+0 dC -1.28e-06 fast -1.0 0.51351917 qs 1061.0 2.9300263 counted 1061.0 rebases 73.0 first 989.0 directQS 1060.0 dd2 1060.0 2.3404205 kernel ffffffff packaged ffffffff
+128 dC 0.0 fast 990.0 2.001839 qs 990.0 2.001839 counted 990.0 rebases 0.0 first 0.0 directQS 990.0 dd2 990.0 2.9880908 kernel ffffffff packaged ffffffff
+256 dC 1.28e-06 fast -1.0 0.64999646 qs 932.0 2.0729752 counted 932.0 rebases 4.0 first 929.0 directQS 932.0 dd2 932.0 3.094618 kernel ffffffff packaged ffffffff
+safe true
+c0 -1.0 step 7.450580596923828e-09 N 8 ref 8
+128 dC 0.0 fast 8.0 0.0 qs 8.0 0.0 counted 8.0 rebases 0.0 first 0.0 directQS 8.0 dd2 8.0 0.0 kernel ff000000 packaged ff000000
+256 dC 9.5367431640625e-07 fast -1.0 -9.536734e-07 qs 8.0 -9.536752e-07 counted 8.0 rebases 3.0 first 2.0 directQS 8.0 dd2 8.0 -9.536752e-07 kernel ff000000 packaged ff000000
+c0 -2.0 step 1e-20 N 23 ref 23
+0 dC -1e-20 fast 23.0 2.0 qs 23.0 2.0 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 23.0 2.0 kernel ff000000 packaged ff000000
+1 dC 0.0 fast 23.0 2.0 qs 23.0 2.0 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 23.0 1.9999999 kernel ff000000 packaged ff000000
+2 dC 1e-20 fast 23.0 1.9999999 qs 23.0 1.9999999 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 23.0 1.9999998 kernel ff000000 packaged ff000000
+c0 -2.0 step 1e-20 N 24 ref 24
+0 dC -1e-20 fast 23.0 2.0000005 qs 23.0 2.0000005 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 24.0 2.0 kernel ffffffff packaged ffffffff
+1 dC 0.0 fast 24.0 2.0 qs 24.0 2.0 counted 24.0 rebases 0.0 first 0.0 directQS 24.0 dd2 24.0 1.9999995 kernel ff000000 packaged ff000000
+2 dC 1e-20 fast 24.0 1.9999995 qs 24.0 1.9999995 counted 24.0 rebases 0.0 first 0.0 directQS 24.0 dd2 24.0 1.999999 kernel ff000000 packaged ff000000
+c0 -2.0 step 1e-20 N 128 ref 128
+0 dC -1e-20 fast 23.0 2.0000005 qs 23.0 2.0000005 counted 23.0 rebases 0.0 first 0.0 directQS 23.0 dd2 128.0 2.0 kernel ffffffff packaged ffffffff
+1 dC 0.0 fast 128.0 2.0 qs 128.0 2.0 counted 128.0 rebases 0.0 first 0.0 directQS 128.0 dd2 128.0 -1.9972346 kernel ff000000 packaged ff000000
+2 dC 1e-20 fast -1.0 0.33455157 qs 128.0 0.39599994 counted 128.0 rebases 31.0 first 35.0 directQS 128.0 dd2 128.0 1.0619423 kernel ff000000 packaged ff000000
+c0 2.0000000074505806 step 7.450580596923828e-09 N 32 ref 1
+14 dC -1.1175870895385742e-08 fast 1.0 2.0 qs -1.0 2.0 counted -1.0 rebases 0.0 first 0.0 directQS 1.0 dd2 1.0 6.0 kernel ffffffff packaged ffffffff
+16 dC 3.725290298461914e-09 fast 1.0 2.0 qs -1.0 2.0 counted -1.0 rebases 0.0 first 0.0 directQS 1.0 dd2 1.0 6.0 kernel ffffffff packaged ffffffff
+c0 0.25001 step 1e-08 N 1061 ref 991
+0 dC -1.28e-06 fast -1.0 0.51351917 qs 1061.0 1.6361545 counted 1061.0 rebases 72.0 first 989.0 directQS 1061.0 dd2 1061.0 1.6361545 kernel ff000000 packaged ff000000
+c0 0.25001 step 1e-08 N 1062 ref 991
+0 dC -1.28e-06 fast -1.0 0.51351917 qs 1061.0 2.9270105 counted 1061.0 rebases 73.0 first 989.0 directQS 1061.0 dd2 1061.0 2.9270105 kernel ffffffff packaged ffffffff
+c0 0.25001 step 1e-08 N 2048 ref 991
+0 dC -1.28e-06 fast -1.0 0.51351917 qs 1061.0 2.9270105 counted 1061.0 rebases 73.0 first 989.0 directQS 1061.0 dd2 1061.0 2.9270105 kernel ffffffff packaged ffffffff
+128 dC 0.0 fast 990.0 2.001839 qs 990.0 2.001839 counted 990.0 rebases 0.0 first 0.0 directQS 990.0 dd2 990.0 2.001839 kernel ffffffff packaged ffffffff
+256 dC 1.28e-06 fast -1.0 0.6499916 qs 932.0 2.0729876 counted 932.0 rebases 4.0 first 929.0 directQS 932.0 dd2 932.0 2.0729876 kernel ffffffff packaged ffffffff
+

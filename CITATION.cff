@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the paper below when using the report, data or figures."
+title: "Mandelbrot Metal 3 Technical White Paper"
+type: dataset
+authors:
+  - family-names: "Stebel"
+    given-names: "Michael"
+    affiliation: "Mandelbrot Metal"
+version: "29e"
+date-released: 2026-12-18
+repository-code: "https://github.com/MDStebel/Mandelbrot-Metal-Research"
+url: "https://mandelbrot-metal.com/the-tech-in-the-app"
+preferred-citation:
+  type: report
+  title: "Mandelbrot Metal 3 Technical White Paper"
+  authors:
+    - family-names: "Stebel"
+      given-names: "Michael"
+  institution:
+    name: "Mandelbrot Metal"
+  number: "29e"
+  license: CC-BY-4.0
+  year: 2026
+  month: 12
+  url: "https://github.com/MDStebel/Mandelbrot-Metal-Research/releases/tag/29e"

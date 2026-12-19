@@ -1,0 +1,37 @@
+Grid 513 257 pixels 131841
+80 vs 160 decimal digits, differing first counts 0
+Fast source vs preview, differing pixel-budget pairs 0
+Fast source vs safe source, differing pixel-budget pairs 2
+
+ preview
+Monotonicity check passed for every pixel.
+Disagreeing classifications for N=1...48, in order [66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 16961, 4368, 1284, 513, 256, 256, 130, 32, 8, 2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Detected by N=48, Decimal and Metal 131584 131584
+No escape in either at N=48 257
+First detection differences in updates, Metal minus Decimal, for samples escaping in both [(-1, 2), (0, 65534), (19, 49087), (20, 12593), (21, 3084), (22, 771), (23, 257), (25, 126), (26, 98), (27, 24), (28, 6), (29, 2)]
+Earlier, same, later updates 2 65534 66048
+Early pixels (x,y,Metal,Decimal), first 10 [(19, -1, 36, 37), (19, 1, 36, 37)]
+Late counts at x negative, zero and positive 65792 256 0
+At (−1,0), Metal and Decimal 24 1
+
+ fast
+Monotonicity check passed for every pixel.
+Disagreeing classifications for N=1...48, in order [66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 16961, 4368, 1284, 513, 256, 256, 130, 32, 8, 2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Detected by N=48, Decimal and Metal 131584 131584
+No escape in either at N=48 257
+First detection differences in updates, Metal minus Decimal, for samples escaping in both [(-1, 2), (0, 65534), (19, 49087), (20, 12593), (21, 3084), (22, 771), (23, 257), (25, 126), (26, 98), (27, 24), (28, 6), (29, 2)]
+Earlier, same, later updates 2 65534 66048
+Early pixels (x,y,Metal,Decimal), first 10 [(19, -1, 36, 37), (19, 1, 36, 37)]
+Late counts at x negative, zero and positive 65792 256 0
+At (−1,0), Metal and Decimal 24 1
+
+ safe
+Monotonicity check passed for every pixel.
+Disagreeing classifications for N=1...48, in order [66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 66048, 16961, 4368, 1284, 513, 256, 256, 130, 32, 8, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Detected by N=48, Decimal and Metal 131584 131584
+No escape in either at N=48 257
+First detection differences in updates, Metal minus Decimal, for samples escaping in both [(0, 65536), (19, 49087), (20, 12593), (21, 3084), (22, 771), (23, 257), (25, 126), (26, 98), (27, 24), (28, 6), (29, 2)]
+Earlier, same, later updates 0 65536 66048
+Early pixels (x,y,Metal,Decimal), first 10 []
+Late counts at x negative, zero and positive 65792 256 0
+At (−1,0), Metal and Decimal 24 1
