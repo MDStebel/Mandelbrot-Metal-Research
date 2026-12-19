@@ -2,7 +2,7 @@
 
 **Michael Stebel**  
 Founder & Principal Engineer, Mandelbrot Metal  
-Revision 29e, December 18, 2026
+Revision 29e, December 18, 2026 · [DOI 10.5281/zenodo.25423137](https://doi.org/10.5281/zenodo.25423137)
 
 [Read the paper (PDF, 1.8 MB)](Mandelbrot-Metal-3-Technical-White-Paper-29e-Compressed.pdf) · [Full-resolution PDF (119 MB)](https://github.com/MDStebel/Mandelbrot-Metal-Research/releases/download/29e/Mandelbrot-Metal-3-Technical-White-Paper-29e.pdf) · [Download the supplement (ZIP, 1.3 MB)](Mandelbrot-Metal-29b-Supplement.zip)
 
@@ -51,7 +51,7 @@ The [online reader](https://mandelbrot-metal.com/the-tech-in-the-app) tracks the
 
 ## Citation
 
-Stebel, Michael. *Mandelbrot Metal 3 Technical White Paper*. Revision 29e. Mandelbrot Metal, December 18, 2026. [Versioned record](https://github.com/MDStebel/Mandelbrot-Metal-Research/releases/tag/29e).
+Stebel, Michael. *Mandelbrot Metal 3 Technical White Paper*. Revision 29e. Mandelbrot Metal, December 18, 2026. [https://doi.org/10.5281/zenodo.25423137](https://doi.org/10.5281/zenodo.25423137) · [GitHub release](https://github.com/MDStebel/Mandelbrot-Metal-Research/releases/tag/29e).
 
 To verify the three release downloads, place them and [SHA256SUMS](SHA256SUMS) together and run `shasum -a 256 -c SHA256SUMS` on macOS.
 

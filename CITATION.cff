@@ -12,6 +12,7 @@ repository-code: "https://github.com/MDStebel/Mandelbrot-Metal-Research"
 url: "https://mandelbrot-metal.com/the-tech-in-the-app"
 preferred-citation:
   type: report
+  doi: "10.5281/zenodo.25423137"
   title: "Mandelbrot Metal 3 Technical White Paper"
   authors:
     - family-names: "Stebel"
